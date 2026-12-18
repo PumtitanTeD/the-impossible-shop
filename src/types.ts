@@ -1,0 +1,10 @@
+export type MarketId = 'fantasy' | 'historical' | 'space' | 'future';
+export type Rarity = 'Uncommon' | 'Rare' | 'Legendary' | 'Mythic';
+export type User = { id: string; name: string; balance: number; wishlist: string[]; following: string[]; role?: 'USER' | 'MODERATOR' | 'ADMIN'; status?: string; username?: string };
+export type Review = { id: string; userId: string; rating: number; text: string; createdAt: string };
+export type Product = { id: string; name: string; description: string; market: MarketId; creatorId: string; ownerId: string; price: number; rarity: Rarity; listed: boolean; likes: string[]; reviews: Review[]; image: string; abilities?: string; notes?: string };
+export type Submission = { id: string; userId: string; name: string; market: MarketId; description: string; abilities: string; notes: string; status: 'pending' | 'approved' | 'rejected'; createdAt: string; productId?: string };
+export type Transaction = { id: string; productId: string; buyerId: string; sellerId: string; price: number; createdAt: string };
+export type Report = { id: string; productId: string; userId: string; reason: string; status: 'open' | 'resolved'; createdAt: string };
+export type DataState = { schemaVersion: 1; users: User[]; products: Product[]; submissions: Submission[]; transactions: Transaction[]; reports: Report[]; currentUserId: string; adminMode: boolean };
+export type ActionResult = { ok: true; data: DataState; message: string } | { ok: false; message: string };

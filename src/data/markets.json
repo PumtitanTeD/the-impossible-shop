@@ -1,0 +1,6 @@
+[
+  {"id":"fantasy","name":"Fantasy Market","shortName":"Fantasy","tagline":"Relics whispered into legend","description":"Arcane instruments, enchanted objects and artifacts from impossible kingdoms.","symbol":"✧","tone":"violet"},
+  {"id":"historical","name":"Historical Market","shortName":"Historical","tagline":"History, rewritten","description":"Objects recovered from timelines that nearly existed.","symbol":"⌛","tone":"amber"},
+  {"id":"space","name":"Space Market","shortName":"Space","tagline":"Beyond the known sky","description":"Alien inventions and cosmic technologies from distant worlds.","symbol":"✦","tone":"cyan"},
+  {"id":"future","name":"Future Market","shortName":"Future","tagline":"Tomorrow, in your hands","description":"Speculative devices and innovations from centuries ahead.","symbol":"◇","tone":"rose"}
+]

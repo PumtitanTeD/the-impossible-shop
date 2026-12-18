@@ -1,0 +1,55 @@
+{
+  "name": "the-impossible-shop-server",
+  "private": true,
+  "version": "1.0.0",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "tsx watch src/main.ts",
+    "start": "node dist/src/main.js",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc -p tsconfig.json",
+    "build:production": "tsc -p tsconfig.production.json",
+    "db:generate": "prisma generate",
+    "db:migrate": "node scripts/database-write-guard.mjs authorize migrate migration && node postgresql/scripts/check-supabase.mjs --preflight && prisma migrate deploy",
+    "db:generate:sqlite": "prisma generate --config prisma/sqlite.config.ts",
+    "db:migrate:sqlite": "node scripts/database-write-guard.mjs authorize migrate-sqlite sqlite && prisma migrate deploy --config prisma/sqlite.config.ts",
+    "db:check": "node postgresql/scripts/check-supabase.mjs",
+    "db:import": "node postgresql/scripts/import-supabase.mjs",
+    "db:verify": "node postgresql/scripts/verify-supabase.mjs",
+    "db:audit": "node postgresql/scripts/verify-supabase.mjs --live",
+    "db:smoke": "node scripts/smoke-supabase.mjs",
+    "db:integration:write": "node scripts/test-supabase-writes.mjs",
+    "db:seed": "tsx prisma/seed.ts",
+    "db:guard:inspect": "node scripts/database-write-guard.mjs inspect runtime",
+    "db:guard:inspect:migration": "node scripts/database-write-guard.mjs inspect migration",
+    "test:db-guard": "node --test scripts/database-write-guard.test.mjs",
+    "admin:bootstrap": "tsx scripts/bootstrap-admin.ts",
+    "docs:openapi": "tsx scripts/export-openapi.ts",
+    "test": "vitest run --testTimeout 15000 --hookTimeout 30000"
+  },
+  "dependencies": {
+    "@fastify/cookie": "11.1.3",
+    "@fastify/rate-limit": "11.2.1",
+    "@prisma/adapter-better-sqlite3": "7.10.1",
+    "@prisma/adapter-pg": "7.10.1",
+    "@prisma/client": "7.10.1",
+    "argon2": "0.45.1",
+    "fastify": "5.12.7",
+    "pg": "8.23.1",
+    "zod": "4.1.12"
+  },
+  "devDependencies": {
+    "@types/node": "24.7.2",
+    "prisma": "7.10.1",
+    "tsx": "4.20.6",
+    "typescript": "5.9.3",
+    "vitest": "4.1.11"
+  },
+  "overrides": {
+    "light-my-request": "6.6.0"
+  }
+}

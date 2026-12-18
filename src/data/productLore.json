@@ -1,0 +1,957 @@
+{
+  "project": "OVL111 — The Impossible Shop",
+  "document": "Product Concept, Lore & Abilities — Creative Draft",
+  "version": "1.0",
+  "status": "DRAFT_AWAITING_USER_APPROVAL",
+  "language": [
+    "th-TH",
+    "en-US"
+  ],
+  "source_note": "Original product fields come from the 20-item JSON supplied by the user in the conversation; the creative fields are newly proposed and are NOT approved existing database records. Listed flags reflect the supplied export, not live data.",
+  "fictional_disclaimer": {
+    "th": "สินค้าและความสามารถทั้งหมดเป็นจินตนาการ สินค้าในระบบมีกรรมสิทธิ์เสมือน 1/1; Dream Coin เป็นเครดิตจำลอง ไม่มีมูลค่าเงินจริง และไม่มีสินค้าจริงจัดส่ง",
+    "en": "All products and abilities are fictional. Each is a unique 1/1 virtual collectible. Dream Coins have no real-world monetary value. No physical goods are delivered."
+  },
+  "items": [
+    {
+      "id": "OVL-001",
+      "name": "The Moonwell Compass",
+      "market": "fantasy",
+      "original": {
+        "description_en": "A brass compass that points toward the place you most need to find.",
+        "creator_id": "nova",
+        "owner_id": "nova",
+        "price_dc": 760,
+        "rarity": "Mythic",
+        "listed_at_export": true
+      },
+      "draft_content": {
+        "concept": {
+          "th": "เข็มทิศที่ค้นหา “สถานที่ที่จำเป็น” ไม่ใช่ทิศเหนือ",
+          "en": "A compass that seeks the place its bearer needs, not magnetic north."
+        },
+        "lore": {
+          "th": "ช่างทำเข็มทิศแห่งบ่อน้ำจันทร์สร้างมันขึ้นหลังผู้แสวงทางกลับบ้านหลงอยู่ในป่าที่ไม่มีแผนที่ เข็มทิศจึงเรียนรู้ที่จะฟังความปรารถนาลึกกว่าคำขอของผู้ถือ",
+          "en": "A cartographer at Moonwell made the compass for wanderers lost in a forest no map could hold. Its needle learned to listen to needs beneath spoken wishes."
+        },
+        "abilities": [
+          {
+            "th": "ชี้ทิศสู่สถานที่ซึ่งช่วยผู้ถือก้าวผ่านปัญหาสำคัญที่สุดในขณะนั้น",
+            "en": "Points toward a place connected to the bearer’s most urgent need."
+          },
+          {
+            "th": "ส่องแสงฟ้าจันทร์เมื่อเส้นทางที่ค้นพบอยู่ใกล้",
+            "en": "Glows with moonlight as the sought destination draws near."
+          }
+        ],
+        "limitations": [
+          {
+            "th": "ไม่รับประกันว่าจะพาไปยังสถานที่ที่ผู้ถือ “อยาก” ไป",
+            "en": "It cannot be commanded to point toward a merely desired destination."
+          },
+          {
+            "th": "เมื่อผู้ถือหลอกตัวเอง เข็มจะหมุนจนกว่าจะยอมรับความจริง",
+            "en": "When the bearer denies their true need, the needle circles without settling."
+          }
+        ],
+        "website_description": {
+          "th": "เข็มทิศทองเหลืองแห่งบ่อน้ำจันทร์ไม่ชี้ทิศเหนือ แต่ชี้ไปยังสถานที่ที่คุณจำเป็นต้องพบที่สุด พร้อมแสงจันทร์นำทางอย่างลึกลับ",
+          "en": "A moonlit brass compass that points not north, but toward the place you most need to find. Its quiet glow turns every journey into a question of what truly matters."
+        }
+      }
+    },
+    {
+      "id": "OVL-002",
+      "name": "Emberglass Crown",
+      "market": "fantasy",
+      "original": {
+        "description_en": "A crown forged from a dragon's final breath, warm even in snow.",
+        "creator_id": "lumi",
+        "owner_id": "lumi",
+        "price_dc": 940,
+        "rarity": "Legendary",
+        "listed_at_export": true
+      },
+      "draft_content": {
+        "concept": {
+          "th": "มงกุฎที่เก็บความอบอุ่นจากลมหายใจสุดท้ายของมังกร",
+          "en": "A crown that keeps the last warmth of a dragon’s breath."
+        },
+        "lore": {
+          "th": "เล่ากันว่ามังกรเฒ่าเป่าลมหายใจสุดท้ายลงในแก้วภูเขาไฟเพื่อปกป้องราชอาณาจักรที่กำลังจมในหิมะ ช่างหลวงหล่อแก้วนั้นเป็นมงกุฎแทนการสร้างอาวุธ",
+          "en": "Legend says an ancient dragon breathed its final flame into volcanic glass to spare a snowbound kingdom. Rather than forge a weapon, the royal smith shaped that ember into a crown."
+        },
+        "abilities": [
+          {
+            "th": "แผ่ความอบอุ่นนุ่มนวลให้ผู้สวมและผู้ที่ยืนใกล้",
+            "en": "Radiates a gentle warmth to its wearer and nearby companions."
+          },
+          {
+            "th": "ผลึกแก้วเรืองขึ้นเมื่อผู้สวมเลือกช่วยเหลือผู้อื่น",
+            "en": "Its emberglass brightens when its wearer acts to protect another."
+          }
+        ],
+        "limitations": [
+          {
+            "th": "ไม่สร้างเปลวไฟหรือใช้เป็นอาวุธ",
+            "en": "Its warmth cannot be turned into a weapon or open flame."
+          },
+          {
+            "th": "ความสว่างค่อย ๆ ลดลงเมื่อสวมเพียงเพื่ออำนาจหรือโอ้อวด",
+            "en": "The glow fades when the crown is worn solely for vanity or power."
+          }
+        ],
+        "website_description": {
+          "th": "มงกุฎผลึกแก้วเพลิงจากลมหายใจสุดท้ายของมังกร อบอุ่นแม้ท่ามกลางหิมะ และส่องประกายให้ผู้ที่ปกป้องผู้อื่น",
+          "en": "Forged from a dragon’s final breath, this emberglass crown stays warm even in falling snow. Its fire shines brightest for a keeper, never a conqueror."
+        }
+      }
+    },
+    {
+      "id": "OVL-003",
+      "name": "Whispering Atlas",
+      "market": "fantasy",
+      "original": {
+        "description_en": "Its blank pages reveal a new hidden kingdom each dawn.",
+        "creator_id": "orion",
+        "owner_id": "orion",
+        "price_dc": 680,
+        "rarity": "Rare",
+        "listed_at_export": true
+      },
+      "draft_content": {
+        "concept": {
+          "th": "แอตลาสที่เปิดเผยอาณาจักรลับหนึ่งแห่งในรุ่งเช้าแต่ละวัน",
+          "en": "An atlas that reveals one hidden kingdom at every dawn."
+        },
+        "lore": {
+          "th": "หนังสือถูกเย็บด้วยด้ายจากเส้นขอบฟ้า หลังนักทำแผนที่ผู้หนึ่งขีดฆ่าดินแดนที่ไม่มีใครเชื่อว่ามีอยู่ หน้าว่างจึงเริ่มเล่าเรื่องดินแดนที่โลกหลงลืมด้วยตนเอง",
+          "en": "Bound with threads said to be taken from the horizon, the atlas belonged to a mapmaker who refused to erase impossible lands. One morning its blank pages began to answer."
+        },
+        "abilities": [
+          {
+            "th": "ปรากฏแผนที่อาณาจักรลับแห่งใหม่ทุกยามรุ่งสาง",
+            "en": "Reveals a different hidden kingdom on its pages each morning."
+          },
+          {
+            "th": "รายละเอียดภูมิประเทศมีชีวิตและขยับตามสิ่งที่เกิดขึ้นในเรื่องเล่า",
+            "en": "Its inked terrain subtly shifts as that imagined realm changes."
+          }
+        ],
+        "limitations": [
+          {
+            "th": "แผนที่ของวันก่อนจะเลือนหายเมื่อรุ่งเช้าใหม่มา",
+            "en": "Yesterday’s map fades when the next dawn arrives."
+          },
+          {
+            "th": "แอตลาสไม่ได้เปิดประตูเข้าไปสู่ดินแดนในหน้ากระดาษ",
+            "en": "The book describes realms; it cannot physically open a passage to them."
+          }
+        ],
+        "website_description": {
+          "th": "แอตลาสปกโบราณที่หน้าว่างเผยอาณาจักรลับใหม่ทุกวัน และชวนให้เก็บความพิศวงของแผนที่ที่ไม่มีทางสำรวจได้หมด",
+          "en": "Its empty pages unveil a new hidden kingdom with each sunrise. No two mornings reveal the same map, and no explorer can keep yesterday forever."
+        }
+      }
+    },
+    {
+      "id": "OVL-004",
+      "name": "Starfall Blade",
+      "market": "fantasy",
+      "original": {
+        "description_en": "A ceremonial blade made from the light of a fallen star.",
+        "creator_id": "nova",
+        "owner_id": "nova",
+        "price_dc": 1200,
+        "rarity": "Mythic",
+        "listed_at_export": false
+      },
+      "draft_content": {
+        "concept": {
+          "th": "ดาบพิธีการที่หล่อจากแสงดาวตก ไม่ใช่เหล็กธรรมดา",
+          "en": "A ceremonial sword shaped from the radiance of a fallen star."
+        },
+        "lore": {
+          "th": "นักเฝ้าฟ้ารับประกายสุดท้ายของดาวที่ตกลงบนวิหารร้าง และหล่อแสงนั้นเป็นดาบเพื่อระลึกถึงสิ่งที่จากไป ดาบจึงถูกสืบทอดในพิธีรำลึก ไม่ใช่ในสงคราม",
+          "en": "Star-keepers gathered the last radiance of a meteor above a deserted sanctuary. They gave it the form of a blade, not to win wars, but to remember what had vanished from the sky."
+        },
+        "abilities": [
+          {
+            "th": "คมดาบแผ่แสงสว่างเหมือนดาวตกเมื่อชูขึ้นสู่ท้องฟ้า",
+            "en": "Its blade radiates a comet-like glow when raised beneath the sky."
+          },
+          {
+            "th": "เผยลวดลายกลุ่มดาวเก่าบนผนังและพื้นผิวรอบตัว",
+            "en": "Projects forgotten constellations across nearby surfaces."
+          }
+        ],
+        "limitations": [
+          {
+            "th": "เป็นวัตถุเชิงพิธีการ ไม่ใช่อาวุธเพื่อการต่อสู้",
+            "en": "It is a ceremonial artifact, not a practical combat weapon."
+          },
+          {
+            "th": "แสงจะอ่อนลงเมื่ออยู่ห่างจากท้องฟ้าเป็นเวลานาน",
+            "en": "Its glow weakens after long periods without a view of the sky."
+          }
+        ],
+        "website_description": {
+          "th": "ดาบพิธีการจากแสงดาวตกที่เก็บความทรงจำของกลุ่มดาวเก่าไว้ในคมแสง งดงามและเงียบสงบเกินกว่าจะใช้เพื่อสงคราม",
+          "en": "A ceremonial blade made from fallen starlight. Lift it beneath the heavens and forgotten constellations awaken along its luminous edge."
+        }
+      }
+    },
+    {
+      "id": "OVL-005",
+      "name": "Lantern of Lost Dreams",
+      "market": "fantasy",
+      "original": {
+        "description_en": "Its flame illuminates memories that have been forgotten.",
+        "creator_id": "lumi",
+        "owner_id": "lumi",
+        "price_dc": 520,
+        "rarity": "Rare",
+        "listed_at_export": true
+      },
+      "draft_content": {
+        "concept": {
+          "th": "โคมไฟที่ส่องให้ความทรงจำที่หลงลืมปรากฏเป็นแสง",
+          "en": "A lantern that illuminates forgotten memories rather than darkness."
+        },
+        "lore": {
+          "th": "ผู้ดูแลหอความฝันเก็บประกายจากเรื่องเล่าที่ไม่มีใครจำได้ไว้ในโคมทองเหลือง ทุกครั้งที่จุดไฟ ความทรงจำอันอ่อนโยนจะลอยเป็นเงาเหนือเปลวไฟ",
+          "en": "A keeper of the Dream Archive caught the last sparks of stories no one remembered. Sealed inside an old brass lantern, they flicker back to life when its flame is lit."
+        },
+        "abilities": [
+          {
+            "th": "ทำให้ความทรงจำที่ถูกลืมกลายเป็นภาพแสงชั่วครู่",
+            "en": "Reveals forgotten memories as brief silhouettes of light."
+          },
+          {
+            "th": "เปลวไฟเปลี่ยนโทนตามอารมณ์ของสิ่งที่จดจำได้",
+            "en": "The flame shifts color with the emotion of each recovered recollection."
+          }
+        ],
+        "limitations": [
+          {
+            "th": "ไม่สามารถพิสูจน์ว่าภาพความทรงจำถูกต้องทุกส่วน",
+            "en": "Memories may be incomplete or colored by feeling."
+          },
+          {
+            "th": "ความทรงจำเดียวกันไม่อาจเรียกกลับมาได้ซ้ำในคืนเดียว",
+            "en": "The same recollection cannot be summoned twice in one night."
+          }
+        ],
+        "website_description": {
+          "th": "โคมทองเหลืองที่เปลวไฟเผยเงาความทรงจำที่หายไป พร้อมสีสันของความสุข ความเศร้า และเรื่องราวที่ยังไม่เลือนหมด",
+          "en": "A lantern whose flame illuminates memories once thought lost. Each flicker brings a fleeting silhouette from a dream that almost disappeared."
+        }
+      }
+    },
+    {
+      "id": "OVL-006",
+      "name": "Clockwork Oracle",
+      "market": "historical",
+      "original": {
+        "description_en": "A mechanical seer built in an empire that never fell.",
+        "creator_id": "orion",
+        "owner_id": "orion",
+        "price_dc": 870,
+        "rarity": "Legendary",
+        "listed_at_export": true
+      },
+      "draft_content": {
+        "concept": {
+          "th": "นักพยากรณ์กลไกจากจักรวรรดิทางเลือกที่ไม่เคยล่มสลาย",
+          "en": "A clockwork oracle built in an alternate empire that never fell."
+        },
+        "lore": {
+          "th": "ในจักรวรรดิที่ปฏิเสธการล่มสลาย ช่างกลหลวงบันทึกเหตุการณ์ทุกชั่วอายุคนลงบนวงเฟือง เมื่อวงเฟืองถูกหมุนพร้อมกัน เครื่องจักรจะเสนอคำทำนายจากบทเรียนของผู้คนหลายยุค",
+          "en": "In an empire that never fell, generations of engineers inscribed turning points onto interlocking gears. When the mechanism awakens, centuries of patterns become a cryptic prediction."
+        },
+        "abilities": [
+          {
+            "th": "เรียงเหตุการณ์อดีตเพื่อแสดงภาพความเป็นไปได้ถัดไป",
+            "en": "Combines recorded past events into glimpses of possible outcomes."
+          },
+          {
+            "th": "ส่งเสียงระฆังเบาเมื่อแบบแผนประวัติศาสตร์กำลังจะซ้ำรอย",
+            "en": "Sounds a soft chime when an old historical pattern appears again."
+          }
+        ],
+        "limitations": [
+          {
+            "th": "คำพยากรณ์เป็นความเป็นไปได้ ไม่ใช่อนาคตแน่นอน",
+            "en": "Its predictions are possibilities, never guaranteed futures."
+          },
+          {
+            "th": "ตอบได้เพียงคำถามที่มีบริบทของอดีตรองรับ",
+            "en": "It struggles with questions that have no meaningful precedent."
+          }
+        ],
+        "website_description": {
+          "th": "ผู้หยั่งรู้จักรกลจากจักรวรรดิที่ไม่เคยสูญสิ้น แปลวงเฟืองแห่งอดีตเป็นคำทำนายที่ชวนให้ตั้งคำถามกับอนาคต",
+          "en": "A mechanical seer from an empire that never fell. Its intricate gears study centuries of history to whisper what might happen next."
+        }
+      }
+    },
+    {
+      "id": "OVL-007",
+      "name": "Sunken Library Key",
+      "market": "historical",
+      "original": {
+        "description_en": "The only key to a library beneath a vanished sea.",
+        "creator_id": "nova",
+        "owner_id": "nova",
+        "price_dc": 410,
+        "rarity": "Rare",
+        "listed_at_export": true
+      },
+      "draft_content": {
+        "concept": {
+          "th": "กุญแจเพียงดอกเดียวของห้องสมุดใต้ทะเลที่สูญหาย",
+          "en": "The sole key to a library hidden beneath a vanished sea."
+        },
+        "lore": {
+          "th": "เมื่อมหาสมุทรระเหยหายไปในประวัติศาสตร์อีกสายหนึ่ง บรรณารักษ์คนสุดท้ายฝากกุญแจไว้กับกระแสน้ำหยดสุดท้าย จึงไม่มีใครรู้ว่าประตูที่มันเปิดยังอยู่ตรงไหน",
+          "en": "When a sea vanished from an alternate map, its last librarian entrusted a key to the final drop of water. No one remembers where the library door now stands."
+        },
+        "abilities": [
+          {
+            "th": "เปล่งแสงเมื่ออยู่ใกล้ร่องรอยของหอสมุดที่หายไป",
+            "en": "Glows near traces of the lost library’s entrance."
+          },
+          {
+            "th": "ฉายลายอักษรเก่าเป็นเงาบนผิวน้ำ",
+            "en": "Projects fragments of ancient catalog marks onto water."
+          }
+        ],
+        "limitations": [
+          {
+            "th": "เปิดได้เพียงประตูหอสมุดที่มันสร้างมาเพื่อไข",
+            "en": "It fits only the library door for which it was made."
+          },
+          {
+            "th": "ไม่สามารถบอกตำแหน่งประตูหากไม่มีร่องรอยหลงเหลือ",
+            "en": "It cannot find an entrance when no trace remains nearby."
+          }
+        ],
+        "website_description": {
+          "th": "กุญแจทองเหลืองดอกสุดท้ายของหอสมุดใต้ทะเลที่สาบสูญ เมื่อพบร่องรอยเก่า มันจะเปล่งแสงเหมือนรู้จักทางกลับบ้าน",
+          "en": "The one surviving key to a library beneath a vanished sea. Its blue glimmer stirs wherever lost knowledge has left a trace."
+        }
+      }
+    },
+    {
+      "id": "OVL-008",
+      "name": "Aether Telegraph",
+      "market": "historical",
+      "original": {
+        "description_en": "Transmits messages across alternate centuries.",
+        "creator_id": "lumi",
+        "owner_id": "lumi",
+        "price_dc": 690,
+        "rarity": "Rare",
+        "listed_at_export": false
+      },
+      "draft_content": {
+        "concept": {
+          "th": "เครื่องโทรเลขที่ส่งถ้อยคำข้ามศตวรรษทางเลือก",
+          "en": "A telegraph that sends messages across alternate centuries."
+        },
+        "lore": {
+          "th": "นักประดิษฐ์แห่งโรงส่งสารจักรวรรดิสร้างเครื่องนี้เพื่อส่งคำขอโทษที่มาช้าไปหนึ่งร้อยปี กระแสอีเธอร์จึงพาข้อความไปยังหน้าประวัติศาสตร์อื่นที่ยังมีคนรอฟัง",
+          "en": "An imperial inventor built the telegraph to deliver an apology a century too late. The aether carried the first message into a neighboring history where someone was still listening."
+        },
+        "abilities": [
+          {
+            "th": "ส่งข้อความสั้นไปถึงผู้รับในศตวรรษทางเลือก",
+            "en": "Transmits short messages to a recipient in an alternate century."
+          },
+          {
+            "th": "กระดาษตอบกลับปรากฏลายหมึกจากเวลาที่ต่างกัน",
+            "en": "Prints replies in the script and ink style of the receiving era."
+          }
+        ],
+        "limitations": [
+          {
+            "th": "ไม่กำหนดได้แน่นอนว่าข้อความจะถึงประวัติศาสตร์สายใด",
+            "en": "The exact branch of history receiving a message is unpredictable."
+          },
+          {
+            "th": "ข้อความยาวหรือคลุมเครือมักขาดหายระหว่างทาง",
+            "en": "Long or ambiguous transmissions may arrive incomplete."
+          }
+        ],
+        "website_description": {
+          "th": "โทรเลขทองเหลืองที่ส่งถ้อยคำข้ามศตวรรษและเส้นเวลา คำตอบอาจมาจากโลกที่ไม่มีใครเคยพบเจอ",
+          "en": "A brass-and-aether telegraph that carries messages between alternate centuries. Every reply is proof that another version of history may be listening."
+        }
+      }
+    },
+    {
+      "id": "OVL-009",
+      "name": "The Unwritten Treaty",
+      "market": "historical",
+      "original": {
+        "description_en": "A parchment documenting peace in a world that chose otherwise.",
+        "creator_id": "orion",
+        "owner_id": "orion",
+        "price_dc": 350,
+        "rarity": "Uncommon",
+        "listed_at_export": true
+      },
+      "draft_content": {
+        "concept": {
+          "th": "สนธิสัญญาที่จารึกสันติภาพซึ่งไม่เคยเกิดขึ้น",
+          "en": "A treaty recording the peace an alternate world never achieved."
+        },
+        "lore": {
+          "th": "บนคืนก่อนสงครามใหญ่ นักการทูตคนหนึ่งเขียนคำตกลงที่ไม่มีผู้ใดยอมลงนาม กระดาษบันทึกถ้อยคำเหล่านั้นไว้ เพื่อให้คนรุ่นหลังเห็นว่ามีอีกทางเลือกหนึ่งเสมอ",
+          "en": "On the eve of a great war, a diplomat drafted terms no ruler would sign. The parchment preserved the peace that could have been, so later generations might imagine a different choice."
+        },
+        "abilities": [
+          {
+            "th": "เผยประโยคในข้อตกลงที่เปลี่ยนไปตามผู้เปิดอ่าน",
+            "en": "Reveals alternative clauses depending on who reads it."
+          },
+          {
+            "th": "แสดงเงาคำลงนามของผู้ที่อาจสร้างสันติภาพได้",
+            "en": "Shows the faint signatures of people who might have made peace."
+          }
+        ],
+        "limitations": [
+          {
+            "th": "ไม่สามารถเปลี่ยนเหตุการณ์ที่เกิดขึ้นแล้ว",
+            "en": "It cannot rewrite events that have already happened."
+          },
+          {
+            "th": "ข้อความจะจางหากผู้อ่านหวังใช้เอกสารเพื่อกล่าวโทษเพียงอย่างเดียว",
+            "en": "Its words fade when read only to assign blame."
+          }
+        ],
+        "website_description": {
+          "th": "ม้วนสนธิสัญญาของสันติภาพที่ไม่เคยเกิดขึ้น ทุกบรรทัดสะท้อนทางเลือกที่โลกอีกสายหนึ่งอาจเคยมี",
+          "en": "A parchment documenting peace in a history that chose war instead. Its unwritten signatures preserve the fragile possibility of another outcome."
+        }
+      }
+    },
+    {
+      "id": "OVL-010",
+      "name": "Eclipse Pocket Watch",
+      "market": "historical",
+      "original": {
+        "description_en": "Measures the minutes between two possible histories.",
+        "creator_id": "nova",
+        "owner_id": "nova",
+        "price_dc": 580,
+        "rarity": "Rare",
+        "listed_at_export": true
+      },
+      "draft_content": {
+        "concept": {
+          "th": "นาฬิกาพกที่จับเวลาระหว่างประวัติศาสตร์สองแบบ",
+          "en": "A pocket watch that measures the interval between possible histories."
+        },
+        "lore": {
+          "th": "ช่างทำนาฬิกาพบว่าเหตุการณ์สำคัญบางครั้งเกิดขึ้นสองครั้งในความคิดของโลก เขาจึงสร้างหน้าปัดสุริยคราสเพื่อบันทึกช่วงเงียบงันระหว่างสิ่งที่เกิดและสิ่งที่เกือบเกิด",
+          "en": "A watchmaker believed every turning point casts a second shadow: the history that almost happened. He made an eclipse dial to measure the silence between the two."
+        },
+        "abilities": [
+          {
+            "th": "เข็มคู่บอกจังหวะที่เหตุการณ์สองทางเลือกเกือบมาบรรจบ",
+            "en": "Its twin hands mark moments when two historical possibilities nearly meet."
+          },
+          {
+            "th": "แสดงเงาคราสเมื่อจุดเปลี่ยนสำคัญอยู่ใกล้",
+            "en": "A miniature eclipse appears near a significant turning point."
+          }
+        ],
+        "limitations": [
+          {
+            "th": "ไม่สามารถเดินทางย้อนเวลาหรือหยุดเวลาได้",
+            "en": "It cannot stop time or enable time travel."
+          },
+          {
+            "th": "ค่าบนหน้าปัดเป็นสัญลักษณ์ ไม่ใช่หน่วยเวลาทางวิทยาศาสตร์",
+            "en": "Its readings are symbolic, not scientific units of time."
+          }
+        ],
+        "website_description": {
+          "th": "นาฬิกาพกหน้าปัดสุริยคราสที่นับช่วงห่างของสองประวัติศาสตร์—สิ่งที่เกิดขึ้น และสิ่งที่เกือบจะเกิด",
+          "en": "An eclipse-faced pocket watch that measures the minutes between two possible histories. Its hands mark the spaces where choice becomes legend."
+        }
+      }
+    },
+    {
+      "id": "OVL-011",
+      "name": "Nebula Seed",
+      "market": "space",
+      "original": {
+        "description_en": "A contained fragment of a star nursery, glowing softly.",
+        "creator_id": "lumi",
+        "owner_id": "lumi",
+        "price_dc": 990,
+        "rarity": "Mythic",
+        "listed_at_export": true
+      },
+      "draft_content": {
+        "concept": {
+          "th": "เมล็ดดาวฤกษ์ที่กักช่วงกำเนิดของเนบิวลาไว้",
+          "en": "A contained fragment of a stellar nursery, preserved as a seed."
+        },
+        "lore": {
+          "th": "ผู้สำรวจเก็บประกายจากกลุ่มเมฆที่กำลังก่อดาวไว้ในภาชนะใสเพราะไม่อยากให้แสงแรกของจักรวาลเล็ก ๆ สูญหาย มันจึงเต้นรำราวมีฤดูกาลของตัวเอง",
+          "en": "Explorers captured a spark from a cloud where new stars were forming. Inside its vessel, the little nursery keeps its own patient cycle of light."
+        },
+        "abilities": [
+          {
+            "th": "ฉายภาพคล้ายกาแล็กซีจิ๋วในขวดเมื่อห้องมืด",
+            "en": "Projects the appearance of a miniature star nursery in the dark."
+          },
+          {
+            "th": "แสงเต้นตามจังหวะจำลองของการก่อกำเนิดดาว",
+            "en": "Pulses with the imagined rhythm of star formation."
+          }
+        ],
+        "limitations": [
+          {
+            "th": "ไม่ใช่เมล็ดที่จะเพาะเป็นดาวจริงได้",
+            "en": "It cannot be planted to create an actual star."
+          },
+          {
+            "th": "ความสว่างไม่คงที่และไม่ควรใช้เป็นเครื่องมือบอกเวลา",
+            "en": "Its changing brightness is too irregular to serve as a clock."
+          }
+        ],
+        "website_description": {
+          "th": "เศษเสี้ยวเนบิวลาที่เปล่งแสงอยู่ในภาชนะราวเมล็ดดาวซึ่งยังไม่ถือกำเนิด เก็บความพิศวงของการเริ่มต้นจักรวาลไว้ใกล้มือ",
+          "en": "A softly glowing fragment of a stellar nursery, suspended like a seed of future stars. Inside its vessel, galaxies seem to bloom in miniature."
+        }
+      }
+    },
+    {
+      "id": "OVL-012",
+      "name": "Voidwalker Beacon",
+      "market": "space",
+      "original": {
+        "description_en": "A signal that can guide a traveler through uncharted space.",
+        "creator_id": "orion",
+        "owner_id": "orion",
+        "price_dc": 750,
+        "rarity": "Legendary",
+        "listed_at_export": true
+      },
+      "draft_content": {
+        "concept": {
+          "th": "สัญญาณนำทางที่จดจำเส้นทางในอวกาศซึ่งไม่มีแผนที่",
+          "en": "A beacon that helps travelers navigate unmapped space."
+        },
+        "lore": {
+          "th": "คณะนักสำรวจที่หายไปทิ้งสัญญาณไว้ในความว่างก่อนเส้นทางกลับจะถูกลบจากแผนที่ เครื่องนำทางนี้ทำงานด้วยเสียงสะท้อนของเส้นทางที่ไม่มีใครมองเห็น",
+          "en": "Before an expedition vanished beyond mapped space, its crew left a signal in the void. The beacon echoes pathways that ordinary charts cannot describe."
+        },
+        "abilities": [
+          {
+            "th": "ปล่อยลำแสงแนวทางผ่านบริเวณที่ไร้เครื่องหมาย",
+            "en": "Projects a guiding signal through otherwise unmarked space."
+          },
+          {
+            "th": "แยกสัญญาณนำทางออกจากเสียงรบกวนจักรวาลในเรื่องเล่า",
+            "en": "Distinguishes imagined route echoes from background cosmic noise."
+          }
+        ],
+        "limitations": [
+          {
+            "th": "สัญญาณไม่ได้รับประกันว่าปลายทางจะปลอดภัย",
+            "en": "A clear route does not guarantee a safe destination."
+          },
+          {
+            "th": "เมื่อไม่มีจุดอ้างอิงใดเลย สัญญาณจะค่อย ๆ อ่อนลง",
+            "en": "The beam dims when there are no reference points left to follow."
+          }
+        ],
+        "website_description": {
+          "th": "ประภาคารขนาดย่อมสำหรับผู้เดินทางผ่านห้วงอวกาศไร้แผนที่ ปล่อยเส้นแสงนำไปสู่เส้นทางที่ถูกลืม",
+          "en": "A luminous beacon for travelers crossing uncharted space. Its signal traces a path through the dark—even when no star chart remembers the way."
+        }
+      }
+    },
+    {
+      "id": "OVL-013",
+      "name": "Titan's Teacup",
+      "market": "space",
+      "original": {
+        "description_en": "A tiny cup recovered from a moon sized garden.",
+        "creator_id": "nova",
+        "owner_id": "nova",
+        "price_dc": 290,
+        "rarity": "Uncommon",
+        "listed_at_export": true
+      },
+      "draft_content": {
+        "concept": {
+          "th": "ถ้วยชาจิ๋วจากสวนที่ใหญ่เท่าดวงจันทร์",
+          "en": "A tiny teacup recovered from a garden the size of a moon."
+        },
+        "lore": {
+          "th": "ผู้สำรวจพบถ้วยใบนี้บนโต๊ะที่ถูกห่อหุ้มด้วยพฤกษาจากสวนมหึมา กลีบดอกไม้จิ๋วบนขอบถ้วยชวนสงสัยว่าเจ้าของเดิมใหญ่กว่ามนุษย์หรือเล็กกว่าโลก",
+          "en": "Explorers found the teacup on a table swallowed by a garden that covered an entire moon. The miniature flowers on its rim leave the scale of its former owner a delightful mystery."
+        },
+        "abilities": [
+          {
+            "th": "เมื่อยกถ้วยขึ้นจะเกิดภาพสะท้อนของสวนจันทราในน้ำชา",
+            "en": "Reflects scenes of the moon-sized garden in the tea it holds."
+          },
+          {
+            "th": "มีกลิ่นดอกไม้จากสวนที่ไม่ปรากฏในแผนที่ดวงดาว",
+            "en": "Carries the scent of flowers absent from any known star chart."
+          }
+        ],
+        "limitations": [
+          {
+            "th": "ภาพสวนปรากฏได้เมื่อมีของเหลวอยู่ในถ้วย",
+            "en": "Its garden reflection appears only when the cup contains liquid."
+          },
+          {
+            "th": "ไม่ทำให้เครื่องดื่มเปลี่ยนคุณสมบัติหรือรักษาโรค",
+            "en": "It does not alter a drink’s properties or confer healing powers."
+          }
+        ],
+        "website_description": {
+          "th": "ถ้วยชาขนาดเล็กจากสวนกว้างเท่าดวงจันทร์ ภายในของเหลวอาจสะท้อนภาพสวนที่ไม่มีใครสามารถเดินสำรวจได้หมด",
+          "en": "A tiny cup recovered from a moon-sized garden. Fill it and the surface seems to reflect blossoms from a world impossibly vast."
+        }
+      }
+    },
+    {
+      "id": "OVL-014",
+      "name": "Gravity Loom",
+      "market": "space",
+      "original": {
+        "description_en": "Weaves small changes in gravity into visible patterns.",
+        "creator_id": "lumi",
+        "owner_id": "lumi",
+        "price_dc": 1100,
+        "rarity": "Mythic",
+        "listed_at_export": false
+      },
+      "draft_content": {
+        "concept": {
+          "th": "กี่ทอผ้าที่ทอความเปลี่ยนแปลงของแรงโน้มถ่วงเป็นลวดลาย",
+          "en": "A loom that turns subtle shifts in gravity into visible patterns."
+        },
+        "lore": {
+          "th": "วิศวกรแห่งอู่โคจรสร้างเครื่องนี้เพื่อให้เด็กฝึกงานมองเห็นแรงที่ตามปกติมองไม่เห็น เส้นด้ายแสงจึงถักทอความเคลื่อนไหวของมวลรอบข้างเป็นผืนลวดลาย",
+          "en": "An orbital engineer built this loom so apprentices could see the forces that hold worlds together. Threads of light now weave the movement of nearby masses into changing patterns."
+        },
+        "abilities": [
+          {
+            "th": "สร้างผืนด้ายแสงที่แสดงรูปแบบแรงโน้มถ่วงจำลอง",
+            "en": "Weaves visible light patterns representing imagined gravitational changes."
+          },
+          {
+            "th": "ลวดลายเปลี่ยนตามตำแหน่งวัตถุที่วางรอบเครื่อง",
+            "en": "Its design changes as nearby objects are repositioned."
+          }
+        ],
+        "limitations": [
+          {
+            "th": "ไม่เปลี่ยนแรงโน้มถ่วงจริงหรือใช้ยกวัตถุ",
+            "en": "It does not alter real gravity or lift objects."
+          },
+          {
+            "th": "ผืนด้ายแสงสลายทันทีเมื่อเครื่องหยุดทำงาน",
+            "en": "Its luminous fabric vanishes when the loom falls silent."
+          }
+        ],
+        "website_description": {
+          "th": "กี่ทอแรงโน้มถ่วงที่เปลี่ยนแรงซึ่งมองไม่เห็นเป็นผืนลายแสงแสนละเอียด เหมือนจักรวาลกำลังถักผ้าของตัวเอง",
+          "en": "A celestial loom that weaves slight shifts in gravity into luminous patterns. Each thread reveals an unseen rhythm of the universe."
+        }
+      }
+    },
+    {
+      "id": "OVL-015",
+      "name": "Comet Choir Crystal",
+      "market": "space",
+      "original": {
+        "description_en": "Hums a different melody whenever a comet passes.",
+        "creator_id": "orion",
+        "owner_id": "orion",
+        "price_dc": 620,
+        "rarity": "Rare",
+        "listed_at_export": true
+      },
+      "draft_content": {
+        "concept": {
+          "th": "ผลึกที่เปลี่ยนการผ่านของดาวหางเป็นบทเพลง",
+          "en": "A crystal that turns passing comets into unique melodies."
+        },
+        "lore": {
+          "th": "นักดนตรีบนสถานีเฝ้าดาวได้ยินเสียงจากรอยเส้นทางของดาวหางและฝากมันไว้ในผลึกหนึ่งก้อน ตั้งแต่นั้นผลึกจึงร้องเพลงใหม่เมื่อผู้มาเยือนจากฟากฟ้าผ่านไป",
+          "en": "A musician at a comet observatory imagined that every comet left a song behind. A single crystal learned to hum those fleeting journeys into melody."
+        },
+        "abilities": [
+          {
+            "th": "ส่งเสียงทำนองต่างกันตามดาวหางที่ผ่านในจักรวาลสมมติ",
+            "en": "Hums a different tune for each passing comet in its imagined sky."
+          },
+          {
+            "th": "สะท้อนแสงเป็นโน้ตสีเมื่อทำนองเริ่มขึ้น",
+            "en": "Refracts colored notes of light as the melody begins."
+          }
+        ],
+        "limitations": [
+          {
+            "th": "เงียบสนิทเมื่อไม่มีดาวหางผ่าน",
+            "en": "It falls silent when no comet passes."
+          },
+          {
+            "th": "ไม่สามารถสั่งให้เล่นทำนองเดิมได้ตามต้องการ",
+            "en": "A past melody cannot be replayed on command."
+          }
+        ],
+        "website_description": {
+          "th": "ผลึกแห่งคณะประสานเสียงดาวหาง ทุกการมาเยือนจากห้วงฟ้าจะปลุกบทเพลงครั้งใหม่ที่ไม่อาจบังคับให้ซ้ำได้",
+          "en": "A crystal that sings a new melody whenever a comet passes. No two celestial visitors leave quite the same refrain."
+        }
+      }
+    },
+    {
+      "id": "OVL-016",
+      "name": "Memory Weave",
+      "market": "future",
+      "original": {
+        "description_en": "A ribbon that preserves the feeling of a single moment.",
+        "creator_id": "nova",
+        "owner_id": "nova",
+        "price_dc": 840,
+        "rarity": "Legendary",
+        "listed_at_export": true
+      },
+      "draft_content": {
+        "concept": {
+          "th": "ริบบิ้นที่เก็บ “ความรู้สึก” ของช่วงเวลาหนึ่งไว้โดยไม่เก็บภาพ",
+          "en": "A ribbon preserving the feeling of a moment without recording the event."
+        },
+        "lore": {
+          "th": "ช่างทอความทรงจำไม่อยากให้คนรักจำได้แค่ว่าเกิดอะไรขึ้น จึงทอเส้นใยที่เก็บสัมผัสของความอบอุ่น ความประหม่า และความหวังในหนึ่งลมหายใจ",
+          "en": "A memory-weaver feared that stories remembered facts but forgot feelings. They wove a ribbon capable of keeping one breath of warmth, wonder, or longing intact."
+        },
+        "abilities": [
+          {
+            "th": "เก็บอารมณ์จากช่วงเวลาเดียวเป็นลวดลายแสงในเส้นใย",
+            "en": "Captures the emotional atmosphere of a single chosen moment."
+          },
+          {
+            "th": "เมื่อคลี่ริบบิ้น ผู้ถือสัมผัสบรรยากาศทางอารมณ์ของช่วงนั้น",
+            "en": "Unfurling the ribbon evokes that stored feeling as a shimmering pattern."
+          }
+        ],
+        "limitations": [
+          {
+            "th": "บันทึกได้เพียงหนึ่งช่วงเวลาในคราวเดียว",
+            "en": "Only one moment can be held at a time."
+          },
+          {
+            "th": "ไม่แสดงภาพหรือข้อมูลที่ตรวจสอบความจริงของเหตุการณ์ได้",
+            "en": "It preserves sensation, not verifiable footage or historical fact."
+          }
+        ],
+        "website_description": {
+          "th": "ริบบิ้นแห่งความทรงจำที่เก็บอารมณ์ของช่วงเวลาหนึ่งไว้ในเส้นใยแสง สิ่งที่เหลืออยู่ไม่ใช่ภาพ แต่เป็นความรู้สึก",
+          "en": "A luminous ribbon that preserves the feeling of one fleeting moment. It keeps what memory often loses: the emotion between the facts."
+        }
+      }
+    },
+    {
+      "id": "OVL-017",
+      "name": "Pocket Aurora",
+      "market": "future",
+      "original": {
+        "description_en": "A small device that projects your own private northern lights.",
+        "creator_id": "lumi",
+        "owner_id": "lumi",
+        "price_dc": 470,
+        "rarity": "Rare",
+        "listed_at_export": true
+      },
+      "draft_content": {
+        "concept": {
+          "th": "อุปกรณ์ขนาดพกพาที่ฉายแสงเหนือส่วนตัว",
+          "en": "A pocket-sized device projecting a personal aurora."
+        },
+        "lore": {
+          "th": "นักออกแบบแสงผู้เติบโตในเมืองไร้ท้องฟ้าสร้างมันขึ้นให้ทุกคนมีคืนดูแสงเหนือเป็นของตัวเอง แสงจึงเปลี่ยนสีตามจินตนาการแทนสภาพอากาศจริง",
+          "en": "Raised in a city where towers hid the night sky, a light designer built a private aurora for anyone who missed the wonder overhead. Its colors answer imagination rather than weather."
+        },
+        "abilities": [
+          {
+            "th": "ฉายม่านแสงเหนือจำลองขนาดเล็กในพื้นที่ส่วนตัว",
+            "en": "Projects a miniature aurora within a personal viewing space."
+          },
+          {
+            "th": "ปรับจังหวะสีและเส้นแสงตามธีมอารมณ์ที่เลือก",
+            "en": "Changes the flow and color of its light to match a chosen mood."
+          }
+        ],
+        "limitations": [
+          {
+            "th": "ใช้ได้ในระยะใกล้เท่านั้น ไม่สร้างแสงเหนือบนท้องฟ้าจริง",
+            "en": "It cannot create an aurora in the real sky."
+          },
+          {
+            "th": "ภาพไม่คมชัดในพื้นที่ที่มีแสงจ้ามาก",
+            "en": "The projection becomes faint in strong ambient light."
+          }
+        ],
+        "website_description": {
+          "th": "พกแสงเหนือส่วนตัวไว้ในมือด้วยอุปกรณ์ฉายม่านแสงเหนือจำลองที่เปลี่ยนอารมณ์และสีสันได้ตามใจฝัน",
+          "en": "A tiny device that projects your own private northern lights. Carry a fragment of wonder anywhere the sky feels too far away."
+        }
+      }
+    },
+    {
+      "id": "OVL-018",
+      "name": "Tomorrow's Hourglass",
+      "market": "future",
+      "original": {
+        "description_en": "Each falling grain shows one possible tomorrow.",
+        "creator_id": "orion",
+        "owner_id": "orion",
+        "price_dc": 1050,
+        "rarity": "Mythic",
+        "listed_at_export": true
+      },
+      "draft_content": {
+        "concept": {
+          "th": "นาฬิกาทรายที่แต่ละเม็ดแสดงภาพวันพรุ่งนี้คนละความเป็นไปได้",
+          "en": "An hourglass whose grains show distinct possible tomorrows."
+        },
+        "lore": {
+          "th": "ผู้ออกแบบเวลาสร้างนาฬิกานี้เพื่อเตือนว่าอนาคตไม่มีภาพเดียว ทุกเม็ดทรายจึงบรรจุเงาเหตุการณ์ที่อาจเกิดขึ้นจากการตัดสินใจเล็ก ๆ",
+          "en": "A designer of possible futures made this hourglass to remind people that tomorrow never has a single shape. Each falling grain carries a glimpse of a different path."
+        },
+        "abilities": [
+          {
+            "th": "เม็ดทรายแต่ละเม็ดฉายภาพอนาคตหนึ่งความเป็นไปได้",
+            "en": "Each falling grain reveals one imagined possible tomorrow."
+          },
+          {
+            "th": "เมื่อพลิกกลับ ลำดับภาพความเป็นไปได้จะเรียงตัวใหม่",
+            "en": "Turning the hourglass over reshuffles the sequence of visions."
+          }
+        ],
+        "limitations": [
+          {
+            "th": "ภาพไม่ใช่คำทำนายที่รับประกันว่าจะเกิดขึ้น",
+            "en": "No vision is a guaranteed prediction."
+          },
+          {
+            "th": "ผู้ใช้ไม่สามารถเลือกเม็ดทรายเพื่อบังคับอนาคตได้",
+            "en": "The bearer cannot choose a grain to force its future to happen."
+          }
+        ],
+        "website_description": {
+          "th": "นาฬิกาทรายแห่งวันพรุ่งนี้ ทุกเม็ดเผยเส้นทางอนาคตที่แตกต่าง และเตือนว่าความเป็นไปได้ไม่เคยมีเพียงหนึ่ง",
+          "en": "An hourglass in which every falling grain reveals a possible tomorrow. Turn it over and the future rearranges itself into new dreams."
+        }
+      }
+    },
+    {
+      "id": "OVL-019",
+      "name": "Hologarden Vessel",
+      "market": "future",
+      "original": {
+        "description_en": "Cultivates luminous flowers from imagined ecosystems.",
+        "creator_id": "nova",
+        "owner_id": "nova",
+        "price_dc": 560,
+        "rarity": "Rare",
+        "listed_at_export": false
+      },
+      "draft_content": {
+        "concept": {
+          "th": "แจกันเพาะดอกไม้เรืองแสงจากระบบนิเวศในจินตนาการ",
+          "en": "A vessel that cultivates luminous flowers from imagined ecosystems."
+        },
+        "lore": {
+          "th": "นักพฤกษศาสตร์ในนครสูงเสียดฟ้าไม่มีพื้นที่ปลูกพืช จึงสร้างแจกันที่เพาะสิ่งมีชีวิตจากภาพวาดธรรมชาติที่ยังไม่มีอยู่จริง ดอกไม้เรืองแสงแต่ละดอกจึงเหมือนจดหมายจากโลกที่อาจเกิดขึ้น",
+          "en": "A botanist in a tower city dreamed of gardens that had no room to grow. Inside this vessel, sketches of unknown ecosystems became luminous, temporary blossoms."
+        },
+        "abilities": [
+          {
+            "th": "สร้างภาพดอกไม้เรืองแสงที่เลียนแบบสิ่งแวดล้อมในจินตนาการ",
+            "en": "Cultivates holographic blossoms inspired by imaginary ecosystems."
+          },
+          {
+            "th": "เปลี่ยนรูปทรงและสีเมื่อเลือกแนวคิดระบบนิเวศใหม่",
+            "en": "Changes plant shapes and colors when given a new ecosystem concept."
+          }
+        ],
+        "limitations": [
+          {
+            "th": "ดอกไม้เป็นภาพจำลอง ไม่ใช่พืชจริง",
+            "en": "The flowers are projected concepts, not living plants."
+          },
+          {
+            "th": "การออกแบบแต่ละสวนใช้เวลาบ่มภาพก่อนแสดงผล",
+            "en": "A new garden needs time to form before it can be displayed."
+          }
+        ],
+        "website_description": {
+          "th": "แจกันโฮโลการ์เดนที่ผลิดอกไม้เรืองแสงจากระบบนิเวศในจินตนาการ ให้สวนที่โลกยังไม่มีจริงเติบโตต่อหน้าต่อตา",
+          "en": "A vessel that grows luminous flowers from ecosystems that exist only in imagination. Its ever-changing garden makes room for worlds not yet born."
+        }
+      }
+    },
+    {
+      "id": "OVL-020",
+      "name": "Echo Fabricator",
+      "market": "future",
+      "original": {
+        "description_en": "Recreates the sound of places that no longer exist.",
+        "creator_id": "lumi",
+        "owner_id": "lumi",
+        "price_dc": 730,
+        "rarity": "Legendary",
+        "listed_at_export": true
+      },
+      "draft_content": {
+        "concept": {
+          "th": "เครื่องสร้างเสียงสะท้อนของสถานที่ที่ไม่มีอยู่แล้ว",
+          "en": "A fabricator that recreates the soundscape of vanished places."
+        },
+        "lore": {
+          "th": "นักเก็บเสียงเดินทางรวบรวมเรื่องเล่าจากเมืองร้างและสวนที่ถูกลืม ก่อนสร้างเครื่องจักรให้เสียงระฆัง ฝน และฝีเท้าที่ไม่มีคนได้ยินอีกคืนกลับมาในจินตนาการ",
+          "en": "A collector of lost soundscapes gathered stories of vanished cities and forgotten gardens. The fabricator reassembles their echoes into something that can be heard once more."
+        },
+        "abilities": [
+          {
+            "th": "สร้างบรรยากาศเสียงของสถานที่ที่สาบสูญจากเบาะแสและเรื่องเล่า",
+            "en": "Reconstructs imagined soundscapes of places that no longer exist."
+          },
+          {
+            "th": "แยกชั้นเสียงเช่นลม ฝีเท้า ระฆัง และผู้คนได้",
+            "en": "Separates layers such as wind, footsteps, bells, and distant crowds."
+          }
+        ],
+        "limitations": [
+          {
+            "th": "เป็นการตีความจากข้อมูล ไม่ใช่เสียงบันทึกจริง",
+            "en": "It interprets fragments; it is not an authentic historical recording."
+          },
+          {
+            "th": "สถานที่ที่ไม่มีเบาะแสเพียงพอจะได้ยินเพียงเสียงพร่า",
+            "en": "Places with too few surviving clues produce only indistinct echoes."
+          }
+        ],
+        "website_description": {
+          "th": "เครื่องสร้างเสียงจากสถานที่ที่หายไป ให้คุณได้ยินลม ระฆัง และเสียงชีวิตของโลกที่หลงเหลือเพียงในเรื่องเล่า",
+          "en": "A fabricator that recreates the echoes of places no longer on any map. Listen to imagined streets, bells, and skies that history has gone quiet about."
+        }
+      }
+    }
+  ]
+}

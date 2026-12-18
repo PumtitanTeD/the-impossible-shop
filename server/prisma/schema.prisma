@@ -1,0 +1,332 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model User {
+  id                 String @id
+  name               String
+  role               String @default("USER")
+  kind               String @default("REGISTERED")
+  status             String @default("ACTIVE")
+  deletedAt          DateTime?
+  createdAt          DateTime @default(now())
+  credential         UserCredential?
+  profile            UserProfile?
+  preference         UserPreference?
+  sessions           Session[]
+  passwordResets     PasswordResetToken[]
+  emailVerifications EmailVerificationToken[]
+  securityAuditLogs  SecurityAuditLog[]
+  wallet             Wallet?
+  createdProducts    Product[] @relation("ProductCreator")
+  ownedProducts      Product[] @relation("ProductOwner")
+  previousOwnerships OwnershipEvent[] @relation("PreviousOwner")
+  newOwnerships      OwnershipEvent[] @relation("NewOwner")
+  listings           Listing[]
+  purchases          Purchase[] @relation("Buyer")
+  sales              Purchase[] @relation("Seller")
+  submissions        Submission[] @relation("Submitter")
+  reviewedSubmissions Submission[] @relation("Reviewer")
+  wishlist           Wishlist[]
+  likes              Like[]
+  reviews            Review[]
+  following          Follow[] @relation("Follower")
+  followers          Follow[] @relation("Creator")
+  reports            Report[] @relation("Reporter")
+  resolvedReports    Report[] @relation("ReportResolver")
+  auditLogs          AdminAuditLog[]
+  adminWalletEntries WalletTransaction[] @relation("AdminWalletActor")
+  @@index([role])
+  @@index([status])
+}
+
+model UserCredential {
+  userId         String @id
+  user           User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  username       String @unique
+  email          String @unique
+  passwordHash   String
+  emailVerifiedAt DateTime?
+  updatedAt      DateTime @updatedAt
+}
+
+model UserProfile {
+  userId      String @id
+  user        User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  displayName String
+  avatarUrl   String @default("")
+  bio         String @default("")
+  visibility  String @default("PUBLIC")
+}
+
+model UserPreference {
+  userId        String @id
+  user          User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  theme         String @default("system")
+  emailUpdates  Boolean @default(false)
+}
+
+model Session {
+  id         String @id @default(uuid())
+  userId     String
+  user       User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  tokenHash  String @unique
+  csrfHash   String?
+  createdAt  DateTime @default(now())
+  expiresAt  DateTime
+  revokedAt  DateTime?
+  lastSeenAt DateTime @default(now())
+  @@index([userId, revokedAt])
+  @@index([expiresAt])
+}
+
+model PasswordResetToken {
+  id        String @id @default(uuid())
+  userId    String
+  user      User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  tokenHash String @unique
+  expiresAt DateTime
+  usedAt    DateTime?
+  createdAt DateTime @default(now())
+  @@index([userId, usedAt])
+  @@index([expiresAt])
+}
+
+model EmailVerificationToken {
+  id        String @id @default(uuid())
+  userId    String
+  user      User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  tokenHash String @unique
+  expiresAt DateTime
+  usedAt    DateTime?
+  createdAt DateTime @default(now())
+  @@index([userId, usedAt])
+  @@index([expiresAt])
+}
+
+model SecurityAuditLog {
+  id        String @id @default(uuid())
+  userId    String?
+  user      User? @relation(fields: [userId], references: [id], onDelete: SetNull)
+  action    String
+  detail    String @default("")
+  createdAt DateTime @default(now())
+  @@index([userId, createdAt])
+  @@index([action, createdAt])
+}
+
+model Market {
+  id          String @id
+  name        String @unique
+  shortName   String
+  tagline     String
+  description String
+  symbol      String
+  tone        String
+  products    Product[]
+}
+
+model Product {
+  id          String @id
+  name        String
+  description String
+  marketId    String
+  market      Market @relation(fields: [marketId], references: [id], onDelete: Restrict)
+  creatorId   String
+  creator     User @relation("ProductCreator", fields: [creatorId], references: [id], onDelete: Restrict)
+  ownerId     String
+  owner       User @relation("ProductOwner", fields: [ownerId], references: [id], onDelete: Restrict)
+  rarity      String
+  image       String
+  status      String @default("ACTIVE")
+  abilities   String @default("")
+  notes       String @default("")
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  listing     Listing?
+  ownerships  OwnershipEvent[]
+  purchases   Purchase[]
+  wishlists   Wishlist[]
+  likes       Like[]
+  reviews     Review[]
+  reports     Report[]
+  submission  Submission?
+  @@index([marketId, createdAt])
+  @@index([ownerId])
+  @@index([creatorId])
+  @@index([name])
+}
+
+model OwnershipEvent {
+  id         String @id @default(uuid())
+  productId  String
+  product    Product @relation(fields: [productId], references: [id], onDelete: Restrict)
+  fromUserId String?
+  fromUser   User? @relation("PreviousOwner", fields: [fromUserId], references: [id], onDelete: Restrict)
+  toUserId   String
+  toUser     User @relation("NewOwner", fields: [toUserId], references: [id], onDelete: Restrict)
+  purchaseId String? @unique
+  purchase   Purchase? @relation(fields: [purchaseId], references: [id], onDelete: Restrict)
+  createdAt  DateTime @default(now())
+  @@index([productId, createdAt])
+}
+
+model Listing {
+  id        String @id @default(uuid())
+  productId String @unique
+  product   Product @relation(fields: [productId], references: [id], onDelete: Restrict)
+  sellerId  String
+  seller    User @relation(fields: [sellerId], references: [id], onDelete: Restrict)
+  price     Int
+  status    String @default("ACTIVE")
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  @@index([status, price])
+  @@index([sellerId, status])
+}
+
+model Wallet {
+  userId   String @id
+  user     User @relation(fields: [userId], references: [id], onDelete: Restrict)
+  balance  Int @default(0)
+  entries  WalletTransaction[]
+}
+
+model WalletTransaction {
+  id           String @id @default(uuid())
+  walletUserId String
+  wallet       Wallet @relation(fields: [walletUserId], references: [userId], onDelete: Restrict)
+  delta        Int
+  balanceBefore Int?
+  balanceAfter Int
+  kind         String
+  purchaseId   String?
+  purchase     Purchase? @relation(fields: [purchaseId], references: [id], onDelete: Restrict)
+  adminActorId String?
+  adminActor   User? @relation("AdminWalletActor", fields: [adminActorId], references: [id], onDelete: Restrict)
+  reason       String?
+  referenceId  String?
+  idempotencyKeyHash String? @unique
+  requestHash  String?
+  createdAt    DateTime @default(now())
+  @@index([walletUserId, createdAt])
+  @@index([walletUserId, kind, createdAt])
+  @@index([kind, createdAt])
+  @@index([adminActorId, createdAt])
+  @@index([referenceId])
+  @@index([purchaseId])
+}
+
+model Purchase {
+  id         String @id @default(uuid())
+  productId  String
+  product    Product @relation(fields: [productId], references: [id], onDelete: Restrict)
+  buyerId    String
+  buyer      User @relation("Buyer", fields: [buyerId], references: [id], onDelete: Restrict)
+  sellerId   String
+  seller     User @relation("Seller", fields: [sellerId], references: [id], onDelete: Restrict)
+  price      Int
+  createdAt  DateTime @default(now())
+  ownership  OwnershipEvent?
+  entries    WalletTransaction[]
+  @@index([productId, createdAt])
+  @@index([buyerId, createdAt])
+  @@index([sellerId, createdAt])
+}
+
+model Submission {
+  id           String @id @default(uuid())
+  submitterId  String
+  submitter    User @relation("Submitter", fields: [submitterId], references: [id], onDelete: Restrict)
+  name         String
+  marketId     String
+  description  String
+  abilities    String
+  notes        String
+  status       String @default("PENDING")
+  productId    String? @unique
+  product      Product? @relation(fields: [productId], references: [id], onDelete: Restrict)
+  reviewerId   String?
+  reviewer     User? @relation("Reviewer", fields: [reviewerId], references: [id], onDelete: Restrict)
+  reviewedAt   DateTime?
+  createdAt    DateTime @default(now())
+  @@index([status, createdAt])
+  @@index([submitterId, createdAt])
+}
+
+model Wishlist {
+  userId    String
+  user      User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  productId String
+  product   Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+  @@id([userId, productId])
+  @@index([productId])
+}
+
+model Like {
+  userId    String
+  user      User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  productId String
+  product   Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+  @@id([userId, productId])
+  @@index([productId])
+}
+
+model Review {
+  id        String @id @default(uuid())
+  userId    String
+  user      User @relation(fields: [userId], references: [id], onDelete: Restrict)
+  productId String
+  product   Product @relation(fields: [productId], references: [id], onDelete: Restrict)
+  rating    Int
+  text      String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  @@unique([userId, productId])
+  @@index([productId, createdAt])
+}
+
+model Follow {
+  followerId String
+  follower   User @relation("Follower", fields: [followerId], references: [id], onDelete: Cascade)
+  creatorId  String
+  creator    User @relation("Creator", fields: [creatorId], references: [id], onDelete: Cascade)
+  createdAt  DateTime @default(now())
+  @@id([followerId, creatorId])
+  @@index([creatorId])
+}
+
+model Report {
+  id           String @id @default(uuid())
+  reporterId   String
+  reporter     User @relation("Reporter", fields: [reporterId], references: [id], onDelete: Restrict)
+  productId    String
+  product      Product @relation(fields: [productId], references: [id], onDelete: Restrict)
+  reason       String
+  status       String @default("OPEN")
+  resolverId   String?
+  resolver     User? @relation("ReportResolver", fields: [resolverId], references: [id], onDelete: Restrict)
+  createdAt    DateTime @default(now())
+  resolvedAt   DateTime?
+  @@index([status, createdAt])
+  @@index([productId])
+}
+
+model AdminAuditLog {
+  id        String @id @default(uuid())
+  adminId   String
+  admin     User @relation(fields: [adminId], references: [id], onDelete: Restrict)
+  action    String
+  targetId  String
+  details   String @default("")
+  createdAt DateTime @default(now())
+  @@index([adminId, createdAt])
+  @@index([action, createdAt])
+}

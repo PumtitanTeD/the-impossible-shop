@@ -1,0 +1,35 @@
+node_modules/
+dist/
+qa-*.png
+.edge-qa*/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+
+# Local databases, credentials, backups and generated reports.
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.pem
+*.key
+*.p12
+*.pfx
+*.dump
+*.bak
+*.backup
+*.log
+coverage/
+.cache/
+**/backups/
+**/private/
+
+# AI-generated artwork is not included in this source release.
+# Add your own images at these paths (see README, "Artwork").
+public/assets/products/
+public/assets/home/
+public/assets/markets/
+public/assets/hero-armillary.png

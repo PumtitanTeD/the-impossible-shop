@@ -1,0 +1,11 @@
+node_modules/
+dist/
+generated/
+.env
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+.test-data/
+backups/
+private/

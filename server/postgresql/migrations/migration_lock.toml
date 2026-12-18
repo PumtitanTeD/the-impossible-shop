@@ -1,0 +1,2 @@
+# Separate history. SQLite migrations under prisma/migrations are never applied here.
+provider = "postgresql"

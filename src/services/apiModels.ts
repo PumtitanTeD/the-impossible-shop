@@ -1,0 +1,14 @@
+import type { MarketId, Rarity } from '../types';
+export type ApiMarket = { id: MarketId; name: string; shortName: string; tagline: string; description: string; symbol: string; tone: string };
+export type ApiIdentity = { id: string; name: string; role: 'USER' | 'MODERATOR' | 'ADMIN'; username: string; email: string; emailVerified: boolean };
+export type ApiProfile = { id: string; name: string; credential?: { username: string; email: string }; profile?: { displayName: string; avatarUrl: string | null; bio: string; visibility: string } };
+export type ApiProduct = { id: string; name: string; description: string; marketId: MarketId; creatorId: string; ownerId: string; rarity: Rarity; image: string; abilities: string; notes: string; status: string; creator?: { id: string; name: string }; owner?: { id: string; name: string }; listing?: { status: string; price: number } | null; _count?: { likes: number; reviews: number; wishlists: number } };
+export type ApiReview = { id: string; userId: string; rating: number; text: string; createdAt: string; user?: { id: string; name: string } };
+export type ApiSubmission = { id: string; submitterId: string; name: string; marketId: MarketId; description: string; abilities: string; notes: string; status: 'PENDING' | 'APPROVED' | 'REJECTED'; createdAt: string; productId?: string | null };
+export type ApiPurchase = { id: string; productId: string; buyerId: string; sellerId: string; price: number; createdAt: string };
+export type ApiReport = { id: string; productId: string; reporterId: string; reason: string; status: 'OPEN' | 'RESOLVED'; createdAt: string };
+export type ApiWalletEntry = { id: string; walletUserId: string; delta: number; balanceAfter: number; kind: string; purchaseId?: string | null; createdAt: string; reason?: string | null };
+export type ApiAdminUser = { id: string; name: string; role: 'USER' | 'MODERATOR' | 'ADMIN'; kind?: string; status?: string; wallet?: { balance: number }; credential?: { username: string; email: string } };
+export type ApiAudit = { id: string; adminId: string; action: string; targetId: string; details?: string | null; createdAt: string };
+export type ApiAdjustment = { transactionId: string; targetUserId: string; adminActorId: string; type: string; amount: number; balanceBefore: number; balanceAfter: number; reason: string; referenceId?: string; createdAt: string };
+export type ApiOverview = { users: number; markets: number; products: number; activeListings: number; pendingSubmissions: number; openReports: number; purchases: number };
