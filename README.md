@@ -6,6 +6,9 @@ A fictional marketplace for impossible artifacts: browse markets, open a product
 
 This repository is a **source-only release**. It is a working prototype, not a production service.
 
+> **Status:** the original deployment's database is **temporarily disabled**, so there is no live demo right now. To try the project, run it locally against your own PostgreSQL database (see Quick start).
+> **สถานะ:** ฐานข้อมูลของเว็บต้นฉบับ**ปิดใช้งานชั่วคราว** ตอนนี้จึงไม่มีเว็บให้ลองใช้ ถ้าจะลองให้รันในเครื่องกับฐานข้อมูล PostgreSQL ของคุณเอง
+
 ## What is in it
 
 - **Frontend** (`src/`): React 19, Vite 7, TypeScript, Zustand, React Router. Markets, product pages with lore, search, wishlist, community gallery and submissions, creator hub, wallet, and an admin area.
